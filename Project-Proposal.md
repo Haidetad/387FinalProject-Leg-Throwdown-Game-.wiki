@@ -24,4 +24,8 @@
 
 
 
+
+
 ![Leg Throwdown picture](https://github.com/Haidetad/387FinalProject/blob/master/legthrowdown.jpg)
+Leg Throw Down Exercise
+
