@@ -1,8 +1,8 @@
-**Overview:** Working on your core muscles is one of the better ways to help stay slim. One of the best workouts for this is to do leg throwdowns with a partner. But if you do not have a partner or you just get bored or do not have a good form the best way to make it fun is to play a game. My idea is to make it into a game that randomly picks where your legs go and make sure they touch the ground.
+**Overview:** Working on your core muscles is one of the better ways to help stay slim. One of the best workouts for this is to do leg throwdowns with a partner. But if you do not have a partner or you just get bored and want to change it up the best way to make it fun is to play a game. My idea is to make it into a game that randomly picks where your legs go and make sure they touch the ground.
 
 Primary Components:
 
-1 or 2 Arduino Microprocessors (depends on pin layout)
+1 or 2 Arduino Microprocessors (depends on pin layout needed)
 * 6 Multicolored LEDs (some colors will repeat)
 * Buzzer
 * Display
@@ -14,11 +14,11 @@ Primary Components:
 
 2.  The user must then have their feet hit the load sensor and bring their legs back up to where their heels are points towards the sky.
 
-3. The number of reps will be counted and displayed on a screen (LED or eight segment) after they successfully touch the load sensor and then bring their legs back up. 
+3. The number of reps will be counted and displayed on a screen (LED or eight segments) after they successfully touch the load sensor and then bring their legs back up. 
 
-4. If the user fails to hit the load sensor then the buzzer will go off indictating a no rep.
+4. If the user fails to hit the load sensor then the buzzer will go off indicating a no rep.
 
-5. some ideas I will attempt to add in are increasing the speed the LEDs light up so you have to move faster and maybe adding a load sensor at the top of the rep so you cannot cheat with the reps.
+5. Some ideas I will attempt to add in are increasing the speed the LEDs light up so you have to move faster and maybe adding a load sensor at the top of the rep so you cannot cheat with the reps.
 
 
 
