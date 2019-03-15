@@ -10,8 +10,16 @@ Primary Components:
 
 **Primary Functions:**
 
-The game functions like a Simon says type game. A certain LED will light up and you must .
-It's the users job to tilt the stability toward each LED in the correct randomly generated pattern. The gyroscope tilt readings for x, y, z will be correlated to each corner of the stability board corresponding to the appropriate corner/LED on the board.
-The users score (how many patterns they have completed consecutively) will be displayed on some type of LCD or LED matrix display.
-If the user gets the pattern wrong, a different buzzer tone will sound and the displayed scope will reset to 0 and the randomly generated LED light/buzzer pattern will start at 1 again and increment up 1 as the user achieves higher levels.
-Start, Stop, and Reset button will be implemented as well.
+1.  The game functions like a Simon says type game. A certain LED will light up and you must have your partner throw your legs down in the direction indicated by the LED that lights up. If you do not have a partner then you will need something to hold onto and throw your legs down by yourself.
+
+2.  The user must then have their feet hit the load sensor and bring their legs back up to where their heels are points towards the sky.
+
+3. The number of reps will be counted and displayed on a screen (LED or eight segment) after they successfully touch the load sensor and then bring their legs back up. 
+
+4. If the user fails to hit the load sensor then the buzzer will go off indictating a no rep.
+
+5. some ideas I will attempt to add in are increasing the speed the LEDs light up so you have to move faster and maybe adding a load sensor at the top of the rep so you cannot cheat with the reps.
+
+
+
+
