@@ -10,7 +10,7 @@
 
 **Functions:**
 
-1.  The game functions like a Simon says type game. A certain LED will light up and you must have your partner throw your legs down in the direction indicated by the LED that lights up. If you do not have a partner then you will need something to hold onto and throw your legs down by yourself.
+1.  The game functions like a follow the leader. I might change it to act like a Bopit type game. A certain LED will light up and you must have your partner throw your legs down in the direction indicated by the LED that lights up. If you do not have a partner then you will need something to hold onto and throw your legs down by yourself.
 
 2.  The user must then have their feet hit the load sensor and bring their legs back up to where their heels are points towards the sky.
 
