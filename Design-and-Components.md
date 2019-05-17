@@ -1,2 +1,0 @@
-#  Design
-     * For this project I had to come up with a way for the user to input their throwdowns and the easiest way I could think of was to use multiple load sensors at the foot of the user. The sensors would be installed in wood panels for the user to hit and laid out with 3 such panels so that they have a center, left, and right one to hit. For the game aspect of it, 3 LEDs would be hanging over the head of the user in an arch-like enclosure with the LED's in depicting a panel to hit. A buzzer will go off and the LEDs will flash if you hit the wrong panel.
